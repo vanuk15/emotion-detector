@@ -1,3 +1,4 @@
+<p>Emotion detector</p>
 Emotion Detector Project
 This project is an Emotion Detection System built using Python.
 It utilizes machine learning and deep learning techniques
