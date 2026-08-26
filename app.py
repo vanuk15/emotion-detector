@@ -378,7 +378,7 @@ with left_col:
 
     # ── Upload Section ──
     st.markdown('<div class="section-label">📤 Upload Image Analysis</div>', unsafe_allow_html=True)
-    uploaded_file = st.file_uploader("", type=["jpg", "jpeg", "png"], label_visibility="collapsed")
+    uploaded_file = st.file_uploader("Upload Image", type=["jpg", "jpeg", "png"], label_visibility="collapsed")
 
     result = None
     analyzing = False
